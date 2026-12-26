@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2-alpha.1 — 2026-12-26
+
+### Changed
+
+- Improved the upstream tracking script and refreshed the tracked upstream state.
+
 ## 0.5.1 — 2026-10-03
 
 ### Changed
